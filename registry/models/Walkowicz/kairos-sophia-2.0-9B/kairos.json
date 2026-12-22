@@ -1,0 +1,83 @@
+{
+  "architecture": null,
+  "artifacts": [
+    {
+      "format": "safetensors",
+      "oid": "9ef554aacf5d78904a58d86767528c37cba458f2",
+      "path": "adapter_model.safetensors",
+      "quantization": null,
+      "role": "adapter",
+      "size_bytes": 349243752
+    },
+    {
+      "format": "gguf",
+      "oid": "4fb6cfb9f6aaf60d71c8b61d33a8119a9140f334",
+      "path": "kairos-sophia-2.0-9b.Q5_K_M.gguf",
+      "quantization": "Q5_K_M",
+      "role": "weights",
+      "size_bytes": 6466084288
+    },
+    {
+      "format": "gguf",
+      "oid": "f783a678110ae743311b98c0adad684bd80a4b11",
+      "path": "kairos-sophia-2.0-9b.bf16.gguf",
+      "quantization": "BF16",
+      "role": "weights",
+      "size_bytes": 18010422720
+    }
+  ],
+  "capabilities": {
+    "classification": {
+      "status": "unknown"
+    },
+    "embeddings": {
+      "status": "unknown"
+    },
+    "reasoning": {
+      "status": "unknown"
+    },
+    "reranking": {
+      "status": "unknown"
+    },
+    "structured_output": {
+      "status": "unknown"
+    },
+    "text_generation": {
+      "evidence": "HF pipeline_tag",
+      "status": "declared"
+    },
+    "tool_calling": {
+      "status": "unknown"
+    },
+    "vision": {
+      "status": "unknown"
+    }
+  },
+  "constraints": {
+    "languages": [
+      "en",
+      "pt"
+    ],
+    "max_context_tokens": null,
+    "max_output_tokens": null
+  },
+  "extensions": {
+    "artifact_roles_basis": "filename heuristic; inspect artifacts before loading",
+    "base_models": [
+      "IFM/K2-Horizon-7B"
+    ],
+    "decision_model_tag": false
+  },
+  "model_kind": "chat",
+  "model_version": "2.0",
+  "provenance": {
+    "evidence": [
+      "Hugging Face repository metadata and complete file tree at source revision; inference not tested"
+    ],
+    "generator": "kairos-adapter-pack/0.1.0",
+    "pipeline_tag": "text-generation",
+    "source_revision": "f10be9408ec46fe763c682bd2ca1bed8a8f6d039"
+  },
+  "repo_id": "Walkowicz/kairos-sophia-2.0-9B",
+  "schema_version": "1.0.0"
+}

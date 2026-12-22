@@ -1,0 +1,252 @@
+{
+  "actions": [
+    {
+      "expected_head": "aad3f7bc83fa403791382afb2c7f24bdd08101f8",
+      "manifest_sha256": "17cafb6d17cff3e76ee5c54724dbaf30a88091d04e8b36cf85e0f1883225c2fc",
+      "previous_sha256": null,
+      "repo_id": "Walkowicz/kairos-archeion-1.0-moe-13b",
+      "status": "create"
+    },
+    {
+      "expected_head": "8a576a8814a576df3a612b957ab75c7039b268e2",
+      "manifest_sha256": "2c9bfc557a1dd7b7da2d6ac287923255b0c26bbda37c98857feb26849ff28538",
+      "previous_sha256": null,
+      "repo_id": "Walkowicz/kairos-archeion-1.0-moe-13b-mlx",
+      "status": "create"
+    },
+    {
+      "expected_head": "f3455538ccb55525d742a82d50530750677f33d8",
+      "manifest_sha256": "5b97610160a5841a5601f21ec2a9d8142c6fbc201be79a1730cf5a327286b29f",
+      "previous_sha256": null,
+      "repo_id": "Walkowicz/kairos-phronesis-2.0-maxi",
+      "status": "create"
+    },
+    {
+      "expected_head": "844258a0258df86741d2b4a45f9dc483b410b74c",
+      "manifest_sha256": "291777ed0e43625560cca9b57627838ad66a26637ef43218feb9b670d068a7ea",
+      "previous_sha256": null,
+      "repo_id": "Walkowicz/kairos-phronesis-2.0-maxi-mlx",
+      "status": "create"
+    },
+    {
+      "expected_head": "7f750c29600476b03da8c6b75f7a72679e0e5153",
+      "manifest_sha256": "87dcc069d7ea3fc311cac6a98f9abd4e5b7c360a9b0b4b57f72daaad8506c1d8",
+      "previous_sha256": null,
+      "repo_id": "Walkowicz/kairos-phronesis-2.0-mini",
+      "status": "create"
+    },
+    {
+      "expected_head": "eda32afa14a8496146ce347a5b45b9d08d4604c8",
+      "manifest_sha256": "cb497f904ed817c4aa3bef1b32134f6d6b12d0f4aea99dbcd58cb12e22c45c75",
+      "previous_sha256": null,
+      "repo_id": "Walkowicz/kairos-phronesis-2.0-mini-mlx",
+      "status": "create"
+    },
+    {
+      "expected_head": "2406ae2a075572dfe50c5a52ed3d671ada9aaf27",
+      "manifest_sha256": "b0527e491c01bcaeb5497c31594059114ab5efee63968dc0ec7639c0bed2b1ae",
+      "previous_sha256": null,
+      "repo_id": "Walkowicz/kairos-phronesis-2.0-nano",
+      "status": "create"
+    },
+    {
+      "expected_head": "35b57438e94925fc7afe40a7a6047fcada18e411",
+      "manifest_sha256": "c01fcb3b628caa257be89bc67c6648a1b3f9799be0e574317d16564153478a20",
+      "previous_sha256": null,
+      "repo_id": "Walkowicz/kairos-phronesis-2.0-nano-mlx",
+      "status": "create"
+    },
+    {
+      "expected_head": "22944048d5e4eb3f49774ff0f0e8e25bd6c014f2",
+      "manifest_sha256": "fc0abe509eb3adf8a747d40ab05a02b58cd373879a03382b678897ffa5c4fae5",
+      "previous_sha256": null,
+      "repo_id": "Walkowicz/kairos-phronesis-base-1.0",
+      "status": "create"
+    },
+    {
+      "expected_head": "db35ea6ed319ca265220abb85c18566f5399acbc",
+      "manifest_sha256": "343b1919f019ad70911474f54c536e2efdfe6ce39906cc4ff511c772c6ffa3c9",
+      "previous_sha256": null,
+      "repo_id": "Walkowicz/kairos-phronesis-mini-1.0",
+      "status": "create"
+    },
+    {
+      "expected_head": "ed060b94049fefd95490dc1ee51290582f093d34",
+      "manifest_sha256": "4267cddddd15165cdad0f6f3a261c14f0bcd14556de6eb09770d3fa777db634b",
+      "previous_sha256": null,
+      "repo_id": "Walkowicz/kairos-phronesis-nano-1.0",
+      "status": "create"
+    },
+    {
+      "expected_head": "4f1d9471e2b307cb2820e9e6e69ca2359be5adfa",
+      "manifest_sha256": "da717b8c430668f3e29f3890d68a6daad3dae4c3df39efeddc00a733914b0a81",
+      "previous_sha256": null,
+      "repo_id": "Walkowicz/kairos-pi-2.0-large",
+      "status": "create"
+    },
+    {
+      "expected_head": "6813427a3c249e8a8f94c4c9c26c5a9b2c40690d",
+      "manifest_sha256": "25d6d9dc03c109d9354e93b3247913bc5c22601089e0dc9e3d71a482c4d2e032",
+      "previous_sha256": null,
+      "repo_id": "Walkowicz/kairos-pi-2.0-low",
+      "status": "create"
+    },
+    {
+      "expected_head": "6b93066770b0a3eae4199f73d212110bb96dc300",
+      "manifest_sha256": "4fea7dfa412f57a654921e2e1ceb59c68aa74c340a8b58673ceaa3f8b8b7c4dc",
+      "previous_sha256": null,
+      "repo_id": "Walkowicz/kairos-pi-large-1.0",
+      "status": "create"
+    },
+    {
+      "expected_head": "5358bad0c9a8e336d29e859b00b31f694c055fc0",
+      "manifest_sha256": "95948ee43e80b98b5c42783c03d093cba9b4a4dd2dfd0c55390555db3dcb80cb",
+      "previous_sha256": null,
+      "repo_id": "Walkowicz/kairos-pi-low-1.0",
+      "status": "create"
+    },
+    {
+      "expected_head": "43f0fedc69ec9fffc6a1c8d3197dc285db5c8ff8",
+      "manifest_sha256": "d7d8a3d80e8adbe9ca76dd263a066d4c785b822136b63967458a8b9b41b812ae",
+      "previous_sha256": null,
+      "repo_id": "Walkowicz/kairos-sophia-1.0-27B",
+      "status": "create"
+    },
+    {
+      "expected_head": "f10be9408ec46fe763c682bd2ca1bed8a8f6d039",
+      "manifest_sha256": "aa3e715afb65cc9c02d3bc5680d750a59f95c732d8cf92708b69f3165df923d4",
+      "previous_sha256": null,
+      "repo_id": "Walkowicz/kairos-sophia-2.0-9B",
+      "status": "create"
+    },
+    {
+      "expected_head": "f7464d0f1e8f24dbc614a83e1f1534320a0f1f48",
+      "manifest_sha256": "082aad502f74445d394d66f7b9445947ffd1399166118f746c08b9abc8eafcb0",
+      "previous_sha256": null,
+      "repo_id": "Walkowicz/kairos-sophia-2.5-9b",
+      "status": "create"
+    },
+    {
+      "expected_head": "d98d1ac462ccd387849bd6b5b9e7d03e88b71470",
+      "manifest_sha256": "d17d94a6c72b0448b44e148a172448901faaf697154263f6ccd038d5a6a60318",
+      "previous_sha256": null,
+      "repo_id": "Walkowicz/kairos-sophia-2.5-9b-mlx",
+      "status": "create"
+    },
+    {
+      "expected_head": "b32d4d27c4c19f71577501717f0a576c7ec9789c",
+      "manifest_sha256": "e16ec8775c9db447bc2ecc2e22d301800032124d80ce4ef4868a073a83e82240",
+      "previous_sha256": null,
+      "repo_id": "Walkowicz/kairos-sophia-3.0-moe-26b",
+      "status": "create"
+    },
+    {
+      "expected_head": "02bbed17035fa165f068bfea9862344009904480",
+      "manifest_sha256": "49f927d2524ec54b5b6881ceda644859133283e02b79d59aa25ff9d77618d9b6",
+      "previous_sha256": null,
+      "repo_id": "Walkowicz/kairos-sophia-3.0-moe-26b-mlx",
+      "status": "create"
+    },
+    {
+      "expected_head": "2f69102f5774bba81e2c816ace9288af719f9543",
+      "manifest_sha256": "bd6d8bdf16975bb38242f933176f7fd274dd1e48ec06abf24661a458265ee423",
+      "previous_sha256": null,
+      "repo_id": "Walkowicz/kairos-sophron-1.0-14B",
+      "status": "create"
+    },
+    {
+      "expected_head": "3e3a12815e14a7e6c43e278c0d23b38d04593fef",
+      "manifest_sha256": "e8c4a0e2ca6287e0e8f7268b202a0e66d5fa2fb930b0296527f047516e2763c0",
+      "previous_sha256": null,
+      "repo_id": "Walkowicz/kairos-sophron-2.0-9B",
+      "status": "create"
+    },
+    {
+      "expected_head": "946ef6a909fd53dd1e038388a3a78edf0e7ce719",
+      "manifest_sha256": "ce42a8db3de70aa45a1f5ccd2e4a76d239eace3066a0299977a42d2d0c26cb6e",
+      "previous_sha256": null,
+      "repo_id": "Walkowicz/kairos-sophron-3.0-4b",
+      "status": "create"
+    },
+    {
+      "expected_head": "f0fb92c79a81cee4fd13fc732b438be891474545",
+      "manifest_sha256": "aae1ee5da2cc870737e0f62eb704f01d1d145d48d0b8f4c5c77029915441f9ae",
+      "previous_sha256": null,
+      "repo_id": "Walkowicz/kairos-sophron-3.0-4b-mlx",
+      "status": "create"
+    },
+    {
+      "expected_head": "b34b3499bfea00ad8cea6ed126ba68fef33d8a71",
+      "manifest_sha256": "22532d72fc4fc8dd50cf14643c18ef02dff720a1351e84114841dfd8f9841200",
+      "previous_sha256": null,
+      "repo_id": "Walkowicz/kairos-sophron-3.5-4b",
+      "status": "create"
+    },
+    {
+      "expected_head": "50e42897a66df54c397ac5fbbb97d6a7df6abaa8",
+      "manifest_sha256": "cc6cb2c755c17e806992424b1a5d87c68cbeb8458bd0d41e7416be3435c81e53",
+      "previous_sha256": null,
+      "repo_id": "Walkowicz/kairos-sophron-3.5-4b-mlx",
+      "status": "create"
+    },
+    {
+      "expected_head": "d1c97e5d75be337e86ad69ce35cccb9c4660625a",
+      "manifest_sha256": "665cc760aa327a937244ec883f1c10f95c90b8b4a583ebd2eb41a3fab001fe65",
+      "previous_sha256": null,
+      "repo_id": "Walkowicz/kairos-sotos-1.0-14B",
+      "status": "create"
+    },
+    {
+      "expected_head": "03b392bc53ca87ee47d5a2349a5dc3b62d5f3742",
+      "manifest_sha256": "a6e92fbf6fb1a6e4787129da69fade6fd54ecd97537d742873cad8610e2c0277",
+      "previous_sha256": null,
+      "repo_id": "Walkowicz/kairos-sotos-2.0-4B",
+      "status": "create"
+    },
+    {
+      "expected_head": "783b3b0cc1df7bc3e2c88a3ce1ca2d4c829a77e9",
+      "manifest_sha256": "af3493db20a4d2a1a8c201d62b47106e6dc0e67c49756970382c75321b0d341a",
+      "previous_sha256": null,
+      "repo_id": "Walkowicz/kairos-sotos-3.0-1.7b",
+      "status": "create"
+    },
+    {
+      "expected_head": "5cb00be9d556a45fe63989163c8546e5b3c97656",
+      "manifest_sha256": "5495d2c3af0e1a9a3818f1bb0a15feea013880088b92f06bd9eeaa1c1bc05098",
+      "previous_sha256": null,
+      "repo_id": "Walkowicz/kairos-sotos-3.0-1.7b-mlx",
+      "status": "create"
+    },
+    {
+      "expected_head": "ec18ebac4618b73b86f4bbff5bc84a43d8a7a3a3",
+      "manifest_sha256": "041740b442bd5f6d872116d562147848ff6b7b479fb7540fcfa1994abe68e595",
+      "previous_sha256": null,
+      "repo_id": "Walkowicz/kairos-sotos-3.5-1.7b",
+      "status": "create"
+    },
+    {
+      "expected_head": "7a99b0b574c09a3a41843af0d53c9d7bfb97b175",
+      "manifest_sha256": "8aeed68c33a3111e9be01e0cde79e67359bab29eeb42f18fa3f22cf5e6df4960",
+      "previous_sha256": null,
+      "repo_id": "Walkowicz/kairos-sotos-3.5-1.7b-mlx",
+      "status": "create"
+    },
+    {
+      "expected_head": "624f088bcad50dd2bc848e7e79c303e7a48b6370",
+      "manifest_sha256": "6c82bcb8d6f91d4124fd7da2fd2f0ea9ba2ec42030124eecd6d7e266927910cb",
+      "previous_sha256": null,
+      "repo_id": "Walkowicz/kairos-sotos-3.5-moe-26b",
+      "status": "create"
+    },
+    {
+      "expected_head": "a993d578d578ff0ca9a20653da34a54d4b294fba",
+      "manifest_sha256": "dab50176388ef83cb7eaa3aecfe29aa5a060faa0f9e53cabcab83e5c4062df1a",
+      "previous_sha256": null,
+      "repo_id": "Walkowicz/kairos-sotos-3.5-moe-26b-mlx",
+      "status": "create"
+    }
+  ],
+  "replace_managed": false,
+  "source": "offline public inventory",
+  "version": 1
+}

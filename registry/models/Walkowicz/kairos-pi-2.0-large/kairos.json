@@ -1,0 +1,84 @@
+{
+  "architecture": null,
+  "artifacts": [
+    {
+      "format": "safetensors",
+      "oid": "be186af630e88080c65c0d9f2b656dd9a3e46a97",
+      "path": "model.safetensors",
+      "quantization": null,
+      "role": "weights",
+      "size_bytes": 1569010820
+    },
+    {
+      "format": "onnx",
+      "oid": "067cb7cb6fc8cff9f74c0d10fa05b424eb2fe23b",
+      "path": "onnx/kairos_pi2_large.onnx",
+      "quantization": null,
+      "role": "weights",
+      "size_bytes": 1561158422
+    },
+    {
+      "format": "onnx",
+      "oid": "b0745f5ce3302a7b50c07069a2f300cb9447ac4b",
+      "path": "onnx/kairos_pi2_large_int8.onnx",
+      "quantization": null,
+      "role": "weights",
+      "size_bytes": 707075098
+    }
+  ],
+  "capabilities": {
+    "classification": {
+      "evidence": "HF pipeline_tag",
+      "status": "declared"
+    },
+    "embeddings": {
+      "status": "unknown"
+    },
+    "reasoning": {
+      "status": "unknown"
+    },
+    "reranking": {
+      "status": "unknown"
+    },
+    "structured_output": {
+      "status": "unknown"
+    },
+    "text_generation": {
+      "status": "unknown"
+    },
+    "tool_calling": {
+      "status": "unknown"
+    },
+    "vision": {
+      "status": "unknown"
+    }
+  },
+  "constraints": {
+    "languages": [
+      "en",
+      "pt",
+      "pt-br"
+    ],
+    "max_context_tokens": null,
+    "max_output_tokens": null
+  },
+  "extensions": {
+    "artifact_roles_basis": "filename heuristic; inspect artifacts before loading",
+    "base_models": [
+      "dmis-lab/UltraBERT-380M"
+    ],
+    "decision_model_tag": true
+  },
+  "model_kind": "classifier",
+  "model_version": "2.0",
+  "provenance": {
+    "evidence": [
+      "Hugging Face repository metadata and complete file tree at source revision; inference not tested"
+    ],
+    "generator": "kairos-adapter-pack/0.1.0",
+    "pipeline_tag": "text-classification",
+    "source_revision": "4f1d9471e2b307cb2820e9e6e69ca2359be5adfa"
+  },
+  "repo_id": "Walkowicz/kairos-pi-2.0-large",
+  "schema_version": "1.0.0"
+}

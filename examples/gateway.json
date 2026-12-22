@@ -1,0 +1,21 @@
+{
+  "upstream": "http://127.0.0.1:8080/v1",
+  "models": {
+    "Walkowicz/kairos-sophron-3.5-4b": "REPLACE_WITH_RUNTIME_MODEL_ID"
+  },
+  "endpoints": [
+    "chat/completions"
+  ],
+  "max_parallel": 1,
+  "timeout_seconds": 120,
+  "queue_timeout_seconds": 30,
+  "max_request_bytes": 2097152,
+  "model_profiles": {
+    "Walkowicz/kairos-sophron-3.5-4b": {
+      "endpoints": [
+        "chat/completions"
+      ],
+      "max_output_tokens": 2048
+    }
+  }
+}

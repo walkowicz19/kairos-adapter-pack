@@ -1,0 +1,67 @@
+{
+  "architecture": null,
+  "artifacts": [
+    {
+      "format": "gguf",
+      "oid": "20abcbcbbb1e95e5b64f6adf9bf2d4e9859cb343",
+      "path": "kairos-sophron-1.0-14B-Q4_K_M.gguf",
+      "quantization": "Q4_K_M",
+      "role": "weights",
+      "size_bytes": 8988110208
+    }
+  ],
+  "capabilities": {
+    "classification": {
+      "status": "unknown"
+    },
+    "embeddings": {
+      "status": "unknown"
+    },
+    "reasoning": {
+      "status": "unknown"
+    },
+    "reranking": {
+      "status": "unknown"
+    },
+    "structured_output": {
+      "status": "unknown"
+    },
+    "text_generation": {
+      "evidence": "HF pipeline_tag",
+      "status": "declared"
+    },
+    "tool_calling": {
+      "status": "unknown"
+    },
+    "vision": {
+      "status": "unknown"
+    }
+  },
+  "constraints": {
+    "languages": [
+      "en",
+      "pt"
+    ],
+    "max_context_tokens": null,
+    "max_output_tokens": null
+  },
+  "extensions": {
+    "artifact_roles_basis": "filename heuristic; inspect artifacts before loading",
+    "base_models": [
+      "Qwen/Qwen2.5-Coder-14B-Instruct"
+    ],
+    "decision_model_tag": false
+  },
+  "model_kind": "chat",
+  "model_version": "1.0",
+  "provenance": {
+    "evidence": [
+      "Hugging Face repository metadata and complete file tree at source revision; inference not tested"
+    ],
+    "generator": "kairos-adapter-pack/0.1.0",
+    "pipeline_tag": "text-generation",
+    "source_revision": "2f69102f5774bba81e2c816ace9288af719f9543"
+  },
+  "repo_id": "Walkowicz/kairos-sophron-1.0-14B",
+  "schema_version": "1.0.0"
+}

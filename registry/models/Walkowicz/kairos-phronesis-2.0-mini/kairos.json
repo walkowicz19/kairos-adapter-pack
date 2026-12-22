@@ -1,0 +1,85 @@
+{
+  "architecture": null,
+  "artifacts": [
+    {
+      "format": "gguf",
+      "oid": "a76b47c57199e191ed5e8fd87ca644b749569b3e",
+      "path": "kairos-phronesis-2.0-mini-mmproj.BF16.gguf",
+      "quantization": "BF16",
+      "role": "projector",
+      "size_bytes": 378995136
+    },
+    {
+      "format": "gguf",
+      "oid": "c707800f8a6fbd03cfa7d8889f343e81e4802fe5",
+      "path": "kairos-phronesis-2.0-mini.BF16.gguf",
+      "quantization": "BF16",
+      "role": "weights",
+      "size_bytes": 3466627840
+    },
+    {
+      "format": "gguf",
+      "oid": "8624ac7c426ce27b10192bd0dd898ea15c51a00f",
+      "path": "kairos-phronesis-2.0-mini.Q5_K_M.gguf",
+      "quantization": "Q5_K_M",
+      "role": "weights",
+      "size_bytes": 1258664704
+    }
+  ],
+  "capabilities": {
+    "classification": {
+      "status": "unknown"
+    },
+    "embeddings": {
+      "status": "unknown"
+    },
+    "reasoning": {
+      "status": "unknown"
+    },
+    "reranking": {
+      "status": "unknown"
+    },
+    "structured_output": {
+      "status": "unknown"
+    },
+    "text_generation": {
+      "evidence": "HF pipeline_tag",
+      "status": "declared"
+    },
+    "tool_calling": {
+      "status": "unknown"
+    },
+    "vision": {
+      "evidence": "HF pipeline_tag",
+      "status": "declared"
+    }
+  },
+  "constraints": {
+    "languages": [
+      "en",
+      "pt",
+      "pt-br"
+    ],
+    "max_context_tokens": null,
+    "max_output_tokens": null
+  },
+  "extensions": {
+    "artifact_roles_basis": "filename heuristic; inspect artifacts before loading",
+    "base_models": [
+      "LiquidAI/d1-2B"
+    ],
+    "decision_model_tag": true
+  },
+  "model_kind": "multimodal",
+  "model_version": "2.0",
+  "provenance": {
+    "evidence": [
+      "Hugging Face repository metadata and complete file tree at source revision; inference not tested"
+    ],
+    "generator": "kairos-adapter-pack/0.1.0",
+    "pipeline_tag": "image-text-to-text",
+    "source_revision": "7f750c29600476b03da8c6b75f7a72679e0e5153"
+  },
+  "repo_id": "Walkowicz/kairos-phronesis-2.0-mini",
+  "schema_version": "1.0.0"
+}

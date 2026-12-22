@@ -1,0 +1,83 @@
+{
+  "architecture": null,
+  "artifacts": [
+    {
+      "format": "gguf",
+      "oid": "52c2d391be4eba887423fc607470757b413e1d65",
+      "path": "kairos-sotos-3.5-1.7b.BF16.gguf",
+      "quantization": "BF16",
+      "role": "weights",
+      "size_bytes": 3466625600
+    },
+    {
+      "format": "gguf",
+      "oid": "d8e0c9ff597e3deeab78129e9ce24cd692299771",
+      "path": "kairos-sotos-3.5-1.7b.IQ4_XS.gguf",
+      "quantization": "IQ4_XS",
+      "role": "weights",
+      "size_bytes": 1060564704
+    },
+    {
+      "format": "gguf",
+      "oid": "8ee52bf555064653c7e2d26011387f67ae689a3b",
+      "path": "kairos-sotos-3.5-1.7b.Q5_K_M.gguf",
+      "quantization": "Q5_K_M",
+      "role": "weights",
+      "size_bytes": 1221675744
+    }
+  ],
+  "capabilities": {
+    "classification": {
+      "status": "unknown"
+    },
+    "embeddings": {
+      "status": "unknown"
+    },
+    "reasoning": {
+      "status": "unknown"
+    },
+    "reranking": {
+      "status": "unknown"
+    },
+    "structured_output": {
+      "status": "unknown"
+    },
+    "text_generation": {
+      "evidence": "HF pipeline_tag",
+      "status": "declared"
+    },
+    "tool_calling": {
+      "status": "unknown"
+    },
+    "vision": {
+      "status": "unknown"
+    }
+  },
+  "constraints": {
+    "languages": [
+      "en",
+      "pt"
+    ],
+    "max_context_tokens": null,
+    "max_output_tokens": null
+  },
+  "extensions": {
+    "artifact_roles_basis": "filename heuristic; inspect artifacts before loading",
+    "base_models": [
+      "LiquidAI/LFM3-1.7B"
+    ],
+    "decision_model_tag": false
+  },
+  "model_kind": "chat",
+  "model_version": "3.5",
+  "provenance": {
+    "evidence": [
+      "Hugging Face repository metadata and complete file tree at source revision; inference not tested"
+    ],
+    "generator": "kairos-adapter-pack/0.1.0",
+    "pipeline_tag": "text-generation",
+    "source_revision": "ec18ebac4618b73b86f4bbff5bc84a43d8a7a3a3"
+  },
+  "repo_id": "Walkowicz/kairos-sotos-3.5-1.7b",
+  "schema_version": "1.0.0"
+}

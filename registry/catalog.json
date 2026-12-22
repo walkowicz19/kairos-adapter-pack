@@ -1,0 +1,180 @@
+{
+  "models": [
+    {
+      "manifest": "models/Walkowicz/kairos-sophron-1.0-14B/kairos.json",
+      "repo_id": "Walkowicz/kairos-sophron-1.0-14B",
+      "status": "metadata_only"
+    },
+    {
+      "manifest": "models/Walkowicz/kairos-sotos-1.0-14B/kairos.json",
+      "repo_id": "Walkowicz/kairos-sotos-1.0-14B",
+      "status": "metadata_only"
+    },
+    {
+      "manifest": "models/Walkowicz/kairos-sophia-1.0-27B/kairos.json",
+      "repo_id": "Walkowicz/kairos-sophia-1.0-27B",
+      "status": "metadata_only"
+    },
+    {
+      "manifest": "models/Walkowicz/kairos-sotos-2.0-4B/kairos.json",
+      "repo_id": "Walkowicz/kairos-sotos-2.0-4B",
+      "status": "metadata_only"
+    },
+    {
+      "manifest": "models/Walkowicz/kairos-sophron-2.0-9B/kairos.json",
+      "repo_id": "Walkowicz/kairos-sophron-2.0-9B",
+      "status": "metadata_only"
+    },
+    {
+      "manifest": "models/Walkowicz/kairos-phronesis-mini-1.0/kairos.json",
+      "repo_id": "Walkowicz/kairos-phronesis-mini-1.0",
+      "status": "metadata_only"
+    },
+    {
+      "manifest": "models/Walkowicz/kairos-phronesis-nano-1.0/kairos.json",
+      "repo_id": "Walkowicz/kairos-phronesis-nano-1.0",
+      "status": "metadata_only"
+    },
+    {
+      "manifest": "models/Walkowicz/kairos-phronesis-base-1.0/kairos.json",
+      "repo_id": "Walkowicz/kairos-phronesis-base-1.0",
+      "status": "metadata_only"
+    },
+    {
+      "manifest": "models/Walkowicz/kairos-pi-low-1.0/kairos.json",
+      "repo_id": "Walkowicz/kairos-pi-low-1.0",
+      "status": "metadata_only"
+    },
+    {
+      "manifest": "models/Walkowicz/kairos-pi-large-1.0/kairos.json",
+      "repo_id": "Walkowicz/kairos-pi-large-1.0",
+      "status": "metadata_only"
+    },
+    {
+      "manifest": "models/Walkowicz/kairos-sophia-2.0-9B/kairos.json",
+      "repo_id": "Walkowicz/kairos-sophia-2.0-9B",
+      "status": "metadata_only"
+    },
+    {
+      "manifest": "models/Walkowicz/kairos-sotos-3.0-1.7b/kairos.json",
+      "repo_id": "Walkowicz/kairos-sotos-3.0-1.7b",
+      "status": "metadata_only"
+    },
+    {
+      "manifest": "models/Walkowicz/kairos-sotos-3.0-1.7b-mlx/kairos.json",
+      "repo_id": "Walkowicz/kairos-sotos-3.0-1.7b-mlx",
+      "status": "metadata_only"
+    },
+    {
+      "manifest": "models/Walkowicz/kairos-sophia-2.5-9b/kairos.json",
+      "repo_id": "Walkowicz/kairos-sophia-2.5-9b",
+      "status": "metadata_only"
+    },
+    {
+      "manifest": "models/Walkowicz/kairos-sophia-2.5-9b-mlx/kairos.json",
+      "repo_id": "Walkowicz/kairos-sophia-2.5-9b-mlx",
+      "status": "metadata_only"
+    },
+    {
+      "manifest": "models/Walkowicz/kairos-sophron-3.0-4b/kairos.json",
+      "repo_id": "Walkowicz/kairos-sophron-3.0-4b",
+      "status": "metadata_only"
+    },
+    {
+      "manifest": "models/Walkowicz/kairos-sophron-3.0-4b-mlx/kairos.json",
+      "repo_id": "Walkowicz/kairos-sophron-3.0-4b-mlx",
+      "status": "metadata_only"
+    },
+    {
+      "manifest": "models/Walkowicz/kairos-sophia-3.0-moe-26b/kairos.json",
+      "repo_id": "Walkowicz/kairos-sophia-3.0-moe-26b",
+      "status": "metadata_only"
+    },
+    {
+      "manifest": "models/Walkowicz/kairos-sophia-3.0-moe-26b-mlx/kairos.json",
+      "repo_id": "Walkowicz/kairos-sophia-3.0-moe-26b-mlx",
+      "status": "metadata_only"
+    },
+    {
+      "manifest": "models/Walkowicz/kairos-pi-2.0-low/kairos.json",
+      "repo_id": "Walkowicz/kairos-pi-2.0-low",
+      "status": "metadata_only"
+    },
+    {
+      "manifest": "models/Walkowicz/kairos-pi-2.0-large/kairos.json",
+      "repo_id": "Walkowicz/kairos-pi-2.0-large",
+      "status": "metadata_only"
+    },
+    {
+      "manifest": "models/Walkowicz/kairos-phronesis-2.0-nano/kairos.json",
+      "repo_id": "Walkowicz/kairos-phronesis-2.0-nano",
+      "status": "metadata_only"
+    },
+    {
+      "manifest": "models/Walkowicz/kairos-phronesis-2.0-nano-mlx/kairos.json",
+      "repo_id": "Walkowicz/kairos-phronesis-2.0-nano-mlx",
+      "status": "metadata_only"
+    },
+    {
+      "manifest": "models/Walkowicz/kairos-phronesis-2.0-mini/kairos.json",
+      "repo_id": "Walkowicz/kairos-phronesis-2.0-mini",
+      "status": "metadata_only"
+    },
+    {
+      "manifest": "models/Walkowicz/kairos-phronesis-2.0-mini-mlx/kairos.json",
+      "repo_id": "Walkowicz/kairos-phronesis-2.0-mini-mlx",
+      "status": "metadata_only"
+    },
+    {
+      "manifest": "models/Walkowicz/kairos-phronesis-2.0-maxi/kairos.json",
+      "repo_id": "Walkowicz/kairos-phronesis-2.0-maxi",
+      "status": "metadata_only"
+    },
+    {
+      "manifest": "models/Walkowicz/kairos-phronesis-2.0-maxi-mlx/kairos.json",
+      "repo_id": "Walkowicz/kairos-phronesis-2.0-maxi-mlx",
+      "status": "metadata_only"
+    },
+    {
+      "manifest": "models/Walkowicz/kairos-archeion-1.0-moe-13b/kairos.json",
+      "repo_id": "Walkowicz/kairos-archeion-1.0-moe-13b",
+      "status": "metadata_only"
+    },
+    {
+      "manifest": "models/Walkowicz/kairos-archeion-1.0-moe-13b-mlx/kairos.json",
+      "repo_id": "Walkowicz/kairos-archeion-1.0-moe-13b-mlx",
+      "status": "metadata_only"
+    },
+    {
+      "manifest": "models/Walkowicz/kairos-sotos-3.5-1.7b/kairos.json",
+      "repo_id": "Walkowicz/kairos-sotos-3.5-1.7b",
+      "status": "metadata_only"
+    },
+    {
+      "manifest": "models/Walkowicz/kairos-sotos-3.5-1.7b-mlx/kairos.json",
+      "repo_id": "Walkowicz/kairos-sotos-3.5-1.7b-mlx",
+      "status": "metadata_only"
+    },
+    {
+      "manifest": "models/Walkowicz/kairos-sotos-3.5-moe-26b/kairos.json",
+      "repo_id": "Walkowicz/kairos-sotos-3.5-moe-26b",
+      "status": "metadata_only"
+    },
+    {
+      "manifest": "models/Walkowicz/kairos-sotos-3.5-moe-26b-mlx/kairos.json",
+      "repo_id": "Walkowicz/kairos-sotos-3.5-moe-26b-mlx",
+      "status": "metadata_only"
+    },
+    {
+      "manifest": "models/Walkowicz/kairos-sophron-3.5-4b/kairos.json",
+      "repo_id": "Walkowicz/kairos-sophron-3.5-4b",
+      "status": "metadata_only"
+    },
+    {
+      "manifest": "models/Walkowicz/kairos-sophron-3.5-4b-mlx/kairos.json",
+      "repo_id": "Walkowicz/kairos-sophron-3.5-4b-mlx",
+      "status": "metadata_only"
+    }
+  ],
+  "schema_version": "1.0.0"
+}

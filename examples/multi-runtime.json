@@ -1,0 +1,16 @@
+{
+  "endpoints": ["chat/completions", "responses", "messages"],
+  "max_parallel": 2,
+  "upstreams": {
+    "llama": {"base_url": "http://127.0.0.1:8080/v1", "endpoints": ["chat/completions", "responses"], "max_parallel": 1},
+    "other": {"base_url": "http://127.0.0.1:11434/v1", "endpoints": ["chat/completions", "messages"], "max_parallel": 1}
+  },
+  "models": {
+    "Walkowicz/kairos-sophron-3.5-4b":{"upstream":"llama","id":"REPLACE_SOPHRON_ID"},
+    "Walkowicz/kairos-sotos-3.5-1.7b":{"upstream":"other","id":"REPLACE_SOTOS_ID"}
+  },
+  "model_profiles": {
+    "Walkowicz/kairos-sophron-3.5-4b":{"endpoints":["chat/completions","responses"],"max_output_tokens":2048,"max_input_chars":32000},
+    "Walkowicz/kairos-sotos-3.5-1.7b":{"endpoints":["chat/completions","messages"],"max_output_tokens":1024}
+  }
+}

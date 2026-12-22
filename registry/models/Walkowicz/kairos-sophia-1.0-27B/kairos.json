@@ -1,0 +1,67 @@
+{
+  "architecture": null,
+  "artifacts": [
+    {
+      "format": "safetensors",
+      "oid": "7c1b185846d8e61fc489711e317ccfd67a538098",
+      "path": "adapter_model.safetensors",
+      "quantization": null,
+      "role": "adapter",
+      "size_bytes": 870439776
+    }
+  ],
+  "capabilities": {
+    "classification": {
+      "status": "unknown"
+    },
+    "embeddings": {
+      "status": "unknown"
+    },
+    "reasoning": {
+      "status": "unknown"
+    },
+    "reranking": {
+      "status": "unknown"
+    },
+    "structured_output": {
+      "status": "unknown"
+    },
+    "text_generation": {
+      "evidence": "HF pipeline_tag",
+      "status": "declared"
+    },
+    "tool_calling": {
+      "status": "unknown"
+    },
+    "vision": {
+      "status": "unknown"
+    }
+  },
+  "constraints": {
+    "languages": [
+      "en",
+      "pt"
+    ],
+    "max_context_tokens": null,
+    "max_output_tokens": null
+  },
+  "extensions": {
+    "artifact_roles_basis": "filename heuristic; inspect artifacts before loading",
+    "base_models": [
+      "unsloth/Qwen3.8-27B-unsloth-bnb-4bit"
+    ],
+    "decision_model_tag": false
+  },
+  "model_kind": "chat",
+  "model_version": "1.0",
+  "provenance": {
+    "evidence": [
+      "Hugging Face repository metadata and complete file tree at source revision; inference not tested"
+    ],
+    "generator": "kairos-adapter-pack/0.1.0",
+    "pipeline_tag": "text-generation",
+    "source_revision": "43f0fedc69ec9fffc6a1c8d3197dc285db5c8ff8"
+  },
+  "repo_id": "Walkowicz/kairos-sophia-1.0-27B",
+  "schema_version": "1.0.0"
+}

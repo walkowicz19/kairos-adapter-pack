@@ -1,0 +1,75 @@
+{
+  "architecture": null,
+  "artifacts": [
+    {
+      "format": "gguf",
+      "oid": "6c7b2c9ff3176921a789963a8eb07f80d4bc0296",
+      "path": "kairos-phronesis-nano-1.0.Q5_K_M.gguf",
+      "quantization": "Q5_K_M",
+      "role": "weights",
+      "size_bytes": 420085760
+    },
+    {
+      "format": "gguf",
+      "oid": "9d90afd778c3aaf73b7e4f5977bc411c66404045",
+      "path": "kairos-phronesis-nano-1.0.bf16.gguf",
+      "quantization": "BF16",
+      "role": "weights",
+      "size_bytes": 994156512
+    }
+  ],
+  "capabilities": {
+    "classification": {
+      "status": "unknown"
+    },
+    "embeddings": {
+      "status": "unknown"
+    },
+    "reasoning": {
+      "status": "unknown"
+    },
+    "reranking": {
+      "status": "unknown"
+    },
+    "structured_output": {
+      "status": "unknown"
+    },
+    "text_generation": {
+      "evidence": "HF pipeline_tag",
+      "status": "declared"
+    },
+    "tool_calling": {
+      "status": "unknown"
+    },
+    "vision": {
+      "status": "unknown"
+    }
+  },
+  "constraints": {
+    "languages": [
+      "en",
+      "pt"
+    ],
+    "max_context_tokens": null,
+    "max_output_tokens": null
+  },
+  "extensions": {
+    "artifact_roles_basis": "filename heuristic; inspect artifacts before loading",
+    "base_models": [
+      "Qwen/Qwen2.5-0.5B-Instruct"
+    ],
+    "decision_model_tag": true
+  },
+  "model_kind": "chat",
+  "model_version": "1.0",
+  "provenance": {
+    "evidence": [
+      "Hugging Face repository metadata and complete file tree at source revision; inference not tested"
+    ],
+    "generator": "kairos-adapter-pack/0.1.0",
+    "pipeline_tag": "text-generation",
+    "source_revision": "ed060b94049fefd95490dc1ee51290582f093d34"
+  },
+  "repo_id": "Walkowicz/kairos-phronesis-nano-1.0",
+  "schema_version": "1.0.0"
+}

@@ -1,0 +1,42 @@
+test_character_budget (test_expanded.ExpandedTests.test_character_budget) ... ok
+test_configure_model (test_expanded.ExpandedTests.test_configure_model) ... ok
+test_messages_tool_probe (test_expanded.ExpandedTests.test_messages_tool_probe) ... ok
+test_profiles_all (test_expanded.ExpandedTests.test_profiles_all) ... ok
+test_routing_headers_and_protocols (test_expanded.ExpandedTests.test_routing_headers_and_protocols) ... ok
+test_test_suite_routes (test_expanded.ExpandedTests.test_test_suite_routes) ... ok
+test_auth (test_gateway.GatewayTests.test_auth) ... ok
+test_chat_routing (test_gateway.GatewayTests.test_chat_routing) ... ok
+test_no_redirect (test_gateway.GatewayTests.test_no_redirect) ... ok
+test_reject_over_budget (test_gateway.GatewayTests.test_reject_over_budget) ... ok
+test_reject_unknown (test_gateway.GatewayTests.test_reject_unknown) ... ok
+test_responses_routing (test_gateway.GatewayTests.test_responses_routing) ... ok
+test_size_limit (test_gateway.GatewayTests.test_size_limit) ... ok
+test_stream (test_gateway.GatewayTests.test_stream) ... ok
+test_apply_and_verify_only_manifest (test_hub.HubTests.test_apply_and_verify_only_manifest) ... ok
+test_conflict (test_hub.HubTests.test_conflict) ... ok
+test_duplicate_plan_target (test_hub.HubTests.test_duplicate_plan_target) ... ok
+test_managed_replacement_requires_opt_in (test_hub.HubTests.test_managed_replacement_requires_opt_in) ... ok
+test_manual_manifest_protected (test_hub.HubTests.test_manual_manifest_protected) ... ok
+test_private_after_plan (test_hub.HubTests.test_private_after_plan) ... ok
+test_tampered_plan_digest (test_hub.HubTests.test_tampered_plan_digest) ... ok
+test_all_manifests (test_manifest.ManifestTests.test_all_manifests) ... ok
+test_classifier_not_chat (test_manifest.ManifestTests.test_classifier_not_chat) ... ok
+test_compilation_reproducible (test_manifest.ManifestTests.test_compilation_reproducible) ... ok
+test_no_incomplete (test_manifest.ManifestTests.test_no_incomplete) ... ok
+test_no_private (test_manifest.ManifestTests.test_no_private) ... ok
+test_offline_plan (test_manifest.ManifestTests.test_offline_plan) ... ok
+test_path_traversal (test_manifest.ManifestTests.test_path_traversal) ... ok
+test_policy_budget_and_developer_role (test_manifest.ManifestTests.test_policy_budget_and_developer_role) ... ok
+test_policy_no_drop_tools (test_manifest.ManifestTests.test_policy_no_drop_tools) ... ok
+test_public_inventory (test_manifest.ManifestTests.test_public_inventory) ... ok
+test_revision_only_does_not_change_content (test_manifest.ManifestTests.test_revision_only_does_not_change_content) ... ok
+test_schema_major (test_manifest.ManifestTests.test_schema_major) ... ok
+test_setup_no_overwrite (test_manifest.ManifestTests.test_setup_no_overwrite) ... ok
+test_bad_tool_no_followup (test_probe.TestProbe.test_bad_tool_no_followup) ... ok
+test_chat_tool_roundtrip (test_probe.TestProbe.test_chat_tool_roundtrip) ... ok
+test_responses_tool_roundtrip (test_probe.TestProbe.test_responses_tool_roundtrip) ... ok
+
+----------------------------------------------------------------------
+Ran 37 tests in 0.459s
+
+OK

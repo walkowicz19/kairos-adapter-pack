@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kairos-adapters"
+version = "0.2.0"
+description = "Capability-driven interoperability pack for Kairos models"
+license = {file = "LICENSE"}
+requires-python = ">=3.11"
+dependencies = ["jsonschema>=4.20,<5", "fastapi>=0.110,<1", "httpx>=0.27,<1", "uvicorn>=0.29,<1"]
+
+[project.optional-dependencies]
+hf = ["huggingface_hub>=0.27,<2"]
+
+[project.scripts]
+kairos-adapters = "kairos_adapters.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["kairos_adapters*"]
+
+[tool.setuptools.package-data]
+kairos_adapters = ["manifest.schema.json"]

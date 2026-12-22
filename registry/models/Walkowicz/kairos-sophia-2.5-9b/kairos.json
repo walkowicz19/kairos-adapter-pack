@@ -1,0 +1,84 @@
+{
+  "architecture": null,
+  "artifacts": [
+    {
+      "format": "gguf",
+      "oid": "49b08b35e913cd6f9c48903c2bc6dd6f5e56ee58",
+      "path": "kairos-sophia-2.5-9b.BF16.gguf",
+      "quantization": "BF16",
+      "role": "weights",
+      "size_bytes": 18010422720
+    },
+    {
+      "format": "gguf",
+      "oid": "262a7e28de903023f7d806b39c107dd3d17b0a04",
+      "path": "kairos-sophia-2.5-9b.Q5_K_M.gguf",
+      "quantization": "Q5_K_M",
+      "role": "weights",
+      "size_bytes": 6466084512
+    },
+    {
+      "format": "gguf",
+      "oid": "dd879c3923a442dcc3562870dd52fb3fd2ac3b97",
+      "path": "kairos-sophia-2.5-9b.UD-Q3_K_XL.gguf",
+      "quantization": "UD-Q3_K_XL",
+      "role": "weights",
+      "size_bytes": 4991295136
+    }
+  ],
+  "capabilities": {
+    "classification": {
+      "status": "unknown"
+    },
+    "embeddings": {
+      "status": "unknown"
+    },
+    "reasoning": {
+      "status": "unknown"
+    },
+    "reranking": {
+      "status": "unknown"
+    },
+    "structured_output": {
+      "status": "unknown"
+    },
+    "text_generation": {
+      "evidence": "HF pipeline_tag",
+      "status": "declared"
+    },
+    "tool_calling": {
+      "evidence": "HF model tag; untested",
+      "status": "declared"
+    },
+    "vision": {
+      "status": "unknown"
+    }
+  },
+  "constraints": {
+    "languages": [
+      "en",
+      "pt"
+    ],
+    "max_context_tokens": null,
+    "max_output_tokens": null
+  },
+  "extensions": {
+    "artifact_roles_basis": "filename heuristic; inspect artifacts before loading",
+    "base_models": [
+      "IFM/K2-Horizon-7B"
+    ],
+    "decision_model_tag": false
+  },
+  "model_kind": "chat",
+  "model_version": "2.5",
+  "provenance": {
+    "evidence": [
+      "Hugging Face repository metadata and complete file tree at source revision; inference not tested"
+    ],
+    "generator": "kairos-adapter-pack/0.1.0",
+    "pipeline_tag": "text-generation",
+    "source_revision": "f7464d0f1e8f24dbc614a83e1f1534320a0f1f48"
+  },
+  "repo_id": "Walkowicz/kairos-sophia-2.5-9b",
+  "schema_version": "1.0.0"
+}

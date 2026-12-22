@@ -1,0 +1,32 @@
+name: Publish reviewed manifests
+on:
+  workflow_dispatch:
+    inputs:
+      apply:
+        description: 'Publish reviewed plan to HF (requires protected environment)'
+        type: boolean
+        default: false
+permissions:
+  contents: read
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    environment: hf-publication
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -e '.[hf]'
+      - run: kairos-adapters validate
+      - run: kairos-adapters publish --plan registry/publish-plan.json
+      - if: inputs.apply
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: kairos-adapters publish --plan registry/publish-plan.json --apply
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: publish-result
+          path: publish-report.json

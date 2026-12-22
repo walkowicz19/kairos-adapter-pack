@@ -1,0 +1,75 @@
+{
+  "architecture": null,
+  "artifacts": [
+    {
+      "format": "gguf",
+      "oid": "11a2615525ca192c149d89336163e944f131669f",
+      "path": "sophron-2.0-9b.Q5_K_M.gguf",
+      "quantization": "Q5_K_M",
+      "role": "weights",
+      "size_bytes": 6642544320
+    },
+    {
+      "format": "gguf",
+      "oid": "ec6630bde8019a99f8b42b958384015f5d0f8add",
+      "path": "sophron-2.0-9b.bf16.gguf",
+      "quantization": "BF16",
+      "role": "weights",
+      "size_bytes": 18407321280
+    }
+  ],
+  "capabilities": {
+    "classification": {
+      "status": "unknown"
+    },
+    "embeddings": {
+      "status": "unknown"
+    },
+    "reasoning": {
+      "status": "unknown"
+    },
+    "reranking": {
+      "status": "unknown"
+    },
+    "structured_output": {
+      "status": "unknown"
+    },
+    "text_generation": {
+      "evidence": "HF pipeline_tag",
+      "status": "declared"
+    },
+    "tool_calling": {
+      "status": "unknown"
+    },
+    "vision": {
+      "status": "unknown"
+    }
+  },
+  "constraints": {
+    "languages": [
+      "en",
+      "pt"
+    ],
+    "max_context_tokens": null,
+    "max_output_tokens": null
+  },
+  "extensions": {
+    "artifact_roles_basis": "filename heuristic; inspect artifacts before loading",
+    "base_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "decision_model_tag": false
+  },
+  "model_kind": "chat",
+  "model_version": "2.0",
+  "provenance": {
+    "evidence": [
+      "Hugging Face repository metadata and complete file tree at source revision; inference not tested"
+    ],
+    "generator": "kairos-adapter-pack/0.1.0",
+    "pipeline_tag": "text-generation",
+    "source_revision": "3e3a12815e14a7e6c43e278c0d23b38d04593fef"
+  },
+  "repo_id": "Walkowicz/kairos-sophron-2.0-9B",
+  "schema_version": "1.0.0"
+}

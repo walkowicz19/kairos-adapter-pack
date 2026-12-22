@@ -1,0 +1,76 @@
+{
+  "architecture": null,
+  "artifacts": [
+    {
+      "format": "gguf",
+      "oid": "6ad0db8480f80b14950f8854b21e80d4243ecc7b",
+      "path": "kairos-phronesis-2.0-nano.BF16.gguf",
+      "quantization": "BF16",
+      "role": "weights",
+      "size_bytes": 2159435232
+    },
+    {
+      "format": "gguf",
+      "oid": "aa2b6e630f6e446445a0ee13bd5d26f29f6059dc",
+      "path": "kairos-phronesis-2.0-nano.Q5_K_M.gguf",
+      "quantization": "Q5_K_M",
+      "role": "weights",
+      "size_bytes": 773493472
+    }
+  ],
+  "capabilities": {
+    "classification": {
+      "status": "unknown"
+    },
+    "embeddings": {
+      "status": "unknown"
+    },
+    "reasoning": {
+      "status": "unknown"
+    },
+    "reranking": {
+      "status": "unknown"
+    },
+    "structured_output": {
+      "status": "unknown"
+    },
+    "text_generation": {
+      "evidence": "HF pipeline_tag",
+      "status": "declared"
+    },
+    "tool_calling": {
+      "status": "unknown"
+    },
+    "vision": {
+      "status": "unknown"
+    }
+  },
+  "constraints": {
+    "languages": [
+      "en",
+      "pt",
+      "pt-br"
+    ],
+    "max_context_tokens": null,
+    "max_output_tokens": null
+  },
+  "extensions": {
+    "artifact_roles_basis": "filename heuristic; inspect artifacts before loading",
+    "base_models": [
+      "IFM/K2-Horizon-0.9B"
+    ],
+    "decision_model_tag": true
+  },
+  "model_kind": "chat",
+  "model_version": "2.0",
+  "provenance": {
+    "evidence": [
+      "Hugging Face repository metadata and complete file tree at source revision; inference not tested"
+    ],
+    "generator": "kairos-adapter-pack/0.1.0",
+    "pipeline_tag": "text-generation",
+    "source_revision": "2406ae2a075572dfe50c5a52ed3d671ada9aaf27"
+  },
+  "repo_id": "Walkowicz/kairos-phronesis-2.0-nano",
+  "schema_version": "1.0.0"
+}

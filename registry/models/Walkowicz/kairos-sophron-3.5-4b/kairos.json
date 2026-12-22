@@ -1,0 +1,91 @@
+{
+  "architecture": null,
+  "artifacts": [
+    {
+      "format": "gguf",
+      "oid": "5ddfea3a976a0d51c08fb7dfd7270cf995831b66",
+      "path": "Kairos-Sophron-3.5-4B.BF16.gguf",
+      "quantization": "BF16",
+      "role": "weights",
+      "size_bytes": 7958360992
+    },
+    {
+      "format": "gguf",
+      "oid": "73d221bf0b51b3a8907e15f55659e62bf7701a8b",
+      "path": "Kairos-Sophron-3.5-4B.IQ4_XS.gguf",
+      "quantization": "IQ4_XS",
+      "role": "weights",
+      "size_bytes": 2489054272
+    },
+    {
+      "format": "gguf",
+      "oid": "39cc261d71d7fba40edb0f74a6a5c134df61e33f",
+      "path": "Kairos-Sophron-3.5-4B.Q5_K_M.gguf",
+      "quantization": "Q5_K_M",
+      "role": "weights",
+      "size_bytes": 2828203072
+    },
+    {
+      "format": "gguf",
+      "oid": "c1f54187b4c01e533c4dee6b6240be68432af9da",
+      "path": "Kairos-Sophron-3.5-4B.UD-Q3_K_XL.gguf",
+      "quantization": "UD-Q3_K_XL",
+      "role": "weights",
+      "size_bytes": 2268607552
+    }
+  ],
+  "capabilities": {
+    "classification": {
+      "status": "unknown"
+    },
+    "embeddings": {
+      "status": "unknown"
+    },
+    "reasoning": {
+      "status": "unknown"
+    },
+    "reranking": {
+      "status": "unknown"
+    },
+    "structured_output": {
+      "status": "unknown"
+    },
+    "text_generation": {
+      "evidence": "HF pipeline_tag",
+      "status": "declared"
+    },
+    "tool_calling": {
+      "status": "unknown"
+    },
+    "vision": {
+      "status": "unknown"
+    }
+  },
+  "constraints": {
+    "languages": [
+      "en",
+      "pt"
+    ],
+    "max_context_tokens": null,
+    "max_output_tokens": null
+  },
+  "extensions": {
+    "artifact_roles_basis": "filename heuristic; inspect artifacts before loading",
+    "base_models": [
+      "nvidia/NVIDIA-Nemotron-Labs-Dory1.0-4B-BF16"
+    ],
+    "decision_model_tag": false
+  },
+  "model_kind": "chat",
+  "model_version": "3.5",
+  "provenance": {
+    "evidence": [
+      "Hugging Face repository metadata and complete file tree at source revision; inference not tested"
+    ],
+    "generator": "kairos-adapter-pack/0.1.0",
+    "pipeline_tag": "text-generation",
+    "source_revision": "b34b3499bfea00ad8cea6ed126ba68fef33d8a71"
+  },
+  "repo_id": "Walkowicz/kairos-sophron-3.5-4b",
+  "schema_version": "1.0.0"
+}

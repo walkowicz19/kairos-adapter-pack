@@ -1,0 +1,83 @@
+{
+  "architecture": null,
+  "artifacts": [
+    {
+      "format": "gguf",
+      "oid": "dfe6e0124213af3815da9e59e41a27e2db3055c5",
+      "path": "Kairos-Sophron-3.0-4B.BF16.gguf",
+      "quantization": "BF16",
+      "role": "weights",
+      "size_bytes": 7958360992
+    },
+    {
+      "format": "gguf",
+      "oid": "435cfb8ca6eaf9f522ac4b69d72eb8b4485a0618",
+      "path": "Kairos-Sophron-3.0-4B.Q5_K_M.gguf",
+      "quantization": "Q5_K_M",
+      "role": "weights",
+      "size_bytes": 2837050272
+    },
+    {
+      "format": "gguf",
+      "oid": "95a86009b94bc2e7fe9e0071e135681ba81573a2",
+      "path": "Kairos-Sophron-3.0-4B.UD-Q3_K_XL.gguf",
+      "quantization": "UD-Q3_K_XL",
+      "role": "weights",
+      "size_bytes": 2140812192
+    }
+  ],
+  "capabilities": {
+    "classification": {
+      "status": "unknown"
+    },
+    "embeddings": {
+      "status": "unknown"
+    },
+    "reasoning": {
+      "status": "unknown"
+    },
+    "reranking": {
+      "status": "unknown"
+    },
+    "structured_output": {
+      "status": "unknown"
+    },
+    "text_generation": {
+      "evidence": "HF pipeline_tag",
+      "status": "declared"
+    },
+    "tool_calling": {
+      "status": "unknown"
+    },
+    "vision": {
+      "status": "unknown"
+    }
+  },
+  "constraints": {
+    "languages": [
+      "en",
+      "pt"
+    ],
+    "max_context_tokens": null,
+    "max_output_tokens": null
+  },
+  "extensions": {
+    "artifact_roles_basis": "filename heuristic; inspect artifacts before loading",
+    "base_models": [
+      "nvidia/NVIDIA-Nemotron-Labs-Dory1.0-4B-BF16"
+    ],
+    "decision_model_tag": true
+  },
+  "model_kind": "chat",
+  "model_version": "3.0",
+  "provenance": {
+    "evidence": [
+      "Hugging Face repository metadata and complete file tree at source revision; inference not tested"
+    ],
+    "generator": "kairos-adapter-pack/0.1.0",
+    "pipeline_tag": "text-generation",
+    "source_revision": "946ef6a909fd53dd1e038388a3a78edf0e7ce719"
+  },
+  "repo_id": "Walkowicz/kairos-sophron-3.0-4b",
+  "schema_version": "1.0.0"
+}

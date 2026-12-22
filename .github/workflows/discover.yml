@@ -1,0 +1,25 @@
+name: Discover public Kairos models (read only)
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '15 10 * * *'
+permissions:
+  contents: read
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -e '.[hf]'
+      - run: kairos-adapters discover --snapshot registry/public-inventory.json
+      - run: kairos-adapters generate --snapshot registry/public-inventory.json
+      - run: kairos-adapters validate
+      - run: kairos-adapters plan --output registry/publish-plan.json
+      - run: kairos-adapters publish --plan registry/publish-plan.json --report registry/dry-run-report.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: proposed-registry-and-plan
+          path: registry/

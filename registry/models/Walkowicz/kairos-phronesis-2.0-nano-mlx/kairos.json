@@ -1,0 +1,84 @@
+{
+  "architecture": null,
+  "artifacts": [
+    {
+      "format": "safetensors",
+      "oid": "24172c6d84204d1d5e921200659c419995585713",
+      "path": "5bit/model.safetensors",
+      "quantization": null,
+      "role": "weights",
+      "size_bytes": 741509197
+    },
+    {
+      "format": "safetensors",
+      "oid": "9f15728bb0e1652dfee27b03162d385f388db3f7",
+      "path": "8bit/model.safetensors",
+      "quantization": null,
+      "role": "weights",
+      "size_bytes": 1145833820
+    },
+    {
+      "format": "safetensors",
+      "oid": "d0c225c8dd10e7277b88cbd8b3a41589086ab376",
+      "path": "bf16/model.safetensors",
+      "quantization": null,
+      "role": "weights",
+      "size_bytes": 2156600978
+    }
+  ],
+  "capabilities": {
+    "classification": {
+      "status": "unknown"
+    },
+    "embeddings": {
+      "status": "unknown"
+    },
+    "reasoning": {
+      "status": "unknown"
+    },
+    "reranking": {
+      "status": "unknown"
+    },
+    "structured_output": {
+      "status": "unknown"
+    },
+    "text_generation": {
+      "evidence": "HF pipeline_tag",
+      "status": "declared"
+    },
+    "tool_calling": {
+      "status": "unknown"
+    },
+    "vision": {
+      "status": "unknown"
+    }
+  },
+  "constraints": {
+    "languages": [
+      "en",
+      "pt",
+      "pt-br"
+    ],
+    "max_context_tokens": null,
+    "max_output_tokens": null
+  },
+  "extensions": {
+    "artifact_roles_basis": "filename heuristic; inspect artifacts before loading",
+    "base_models": [
+      "IFM/K2-Horizon-0.9B"
+    ],
+    "decision_model_tag": true
+  },
+  "model_kind": "chat",
+  "model_version": "2.0",
+  "provenance": {
+    "evidence": [
+      "Hugging Face repository metadata and complete file tree at source revision; inference not tested"
+    ],
+    "generator": "kairos-adapter-pack/0.1.0",
+    "pipeline_tag": "text-generation",
+    "source_revision": "35b57438e94925fc7afe40a7a6047fcada18e411"
+  },
+  "repo_id": "Walkowicz/kairos-phronesis-2.0-nano-mlx",
+  "schema_version": "1.0.0"
+}

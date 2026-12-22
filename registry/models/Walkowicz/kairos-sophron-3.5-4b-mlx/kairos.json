@@ -1,0 +1,227 @@
+{
+  "architecture": null,
+  "artifacts": [
+    {
+      "format": "safetensors",
+      "oid": "dcf0af011b809c70f756eb014c2201fb187eeb16",
+      "path": "5bit/model-00001-of-00007.safetensors",
+      "quantization": null,
+      "role": "weights",
+      "size_bytes": 835233704
+    },
+    {
+      "format": "safetensors",
+      "oid": "68145e4139fd4f34fe9a97740acfad24bdfec80e",
+      "path": "5bit/model-00002-of-00007.safetensors",
+      "quantization": null,
+      "role": "weights",
+      "size_bytes": 391461088
+    },
+    {
+      "format": "safetensors",
+      "oid": "a44300b5b8ab6250c0e3d6850a95f7546c8fb221",
+      "path": "5bit/model-00003-of-00007.safetensors",
+      "quantization": null,
+      "role": "weights",
+      "size_bytes": 391454800
+    },
+    {
+      "format": "safetensors",
+      "oid": "97577995b8b7adfb73deb5bd9d32cdb3a3bcca9b",
+      "path": "5bit/model-00004-of-00007.safetensors",
+      "quantization": null,
+      "role": "weights",
+      "size_bytes": 391450648
+    },
+    {
+      "format": "safetensors",
+      "oid": "e0d7393121f68344915e5e87ee9056b74d962dd3",
+      "path": "5bit/model-00005-of-00007.safetensors",
+      "quantization": null,
+      "role": "weights",
+      "size_bytes": 391443512
+    },
+    {
+      "format": "safetensors",
+      "oid": "1d0872fd90f11028927ac273059101e480df3eb5",
+      "path": "5bit/model-00006-of-00007.safetensors",
+      "quantization": null,
+      "role": "weights",
+      "size_bytes": 391438280
+    },
+    {
+      "format": "safetensors",
+      "oid": "78e1fbb3612e9e62ddcdc884dc9e40e1e6d7dedb",
+      "path": "5bit/model-00007-of-00007.safetensors",
+      "quantization": null,
+      "role": "weights",
+      "size_bytes": 382489440
+    },
+    {
+      "format": "safetensors",
+      "oid": "3eab234b5f7d9fa6f11f593839f61e90a06cbf10",
+      "path": "8bit/model-00001-of-00007.safetensors",
+      "quantization": null,
+      "role": "weights",
+      "size_bytes": 924690360
+    },
+    {
+      "format": "safetensors",
+      "oid": "a0363944f34a6f25257e5f6960815eefa00becce",
+      "path": "8bit/model-00002-of-00007.safetensors",
+      "quantization": null,
+      "role": "weights",
+      "size_bytes": 604780784
+    },
+    {
+      "format": "safetensors",
+      "oid": "de796112cdaa947b34ca37ee1d30dd3a806c59e4",
+      "path": "8bit/model-00003-of-00007.safetensors",
+      "quantization": null,
+      "role": "weights",
+      "size_bytes": 604774496
+    },
+    {
+      "format": "safetensors",
+      "oid": "ef1a6463c76d05a0e966e4de243c2dcd25af01e8",
+      "path": "8bit/model-00004-of-00007.safetensors",
+      "quantization": null,
+      "role": "weights",
+      "size_bytes": 604770352
+    },
+    {
+      "format": "safetensors",
+      "oid": "089035e989f77988a13ba45032b8249a97f984b9",
+      "path": "8bit/model-00005-of-00007.safetensors",
+      "quantization": null,
+      "role": "weights",
+      "size_bytes": 604763200
+    },
+    {
+      "format": "safetensors",
+      "oid": "5f1f0bae37cbc2b70e1a00fc0fe6ba6ada32ea9b",
+      "path": "8bit/model-00006-of-00007.safetensors",
+      "quantization": null,
+      "role": "weights",
+      "size_bytes": 604757984
+    },
+    {
+      "format": "safetensors",
+      "oid": "4fbdb9b4f2d357bf84fc21f740b6466b46555b73",
+      "path": "8bit/model-00007-of-00007.safetensors",
+      "quantization": null,
+      "role": "weights",
+      "size_bytes": 590893928
+    },
+    {
+      "format": "safetensors",
+      "oid": "47afa1921639138f65ab724084fa50199925a29e",
+      "path": "bf16/model-00001-of-00007.safetensors",
+      "quantization": null,
+      "role": "weights",
+      "size_bytes": 1148327048
+    },
+    {
+      "format": "safetensors",
+      "oid": "67f3c0aa0a342a9e023dd887a5a23af569255056",
+      "path": "bf16/model-00002-of-00007.safetensors",
+      "quantization": null,
+      "role": "weights",
+      "size_bytes": 1138068272
+    },
+    {
+      "format": "safetensors",
+      "oid": "c04bad86be37c4ac38d84a2473470df84cc9f806",
+      "path": "bf16/model-00003-of-00007.safetensors",
+      "quantization": null,
+      "role": "weights",
+      "size_bytes": 1138063304
+    },
+    {
+      "format": "safetensors",
+      "oid": "a23ea1c7eb9c0ec0b693c9b8e80a84dbb7007047",
+      "path": "bf16/model-00004-of-00007.safetensors",
+      "quantization": null,
+      "role": "weights",
+      "size_bytes": 1138057832
+    },
+    {
+      "format": "safetensors",
+      "oid": "b7075c4ba879b78d22080863366771dd2695a870",
+      "path": "bf16/model-00005-of-00007.safetensors",
+      "quantization": null,
+      "role": "weights",
+      "size_bytes": 1138051352
+    },
+    {
+      "format": "safetensors",
+      "oid": "53c700b675feb5f0b0865aaed314e6092495c065",
+      "path": "bf16/model-00006-of-00007.safetensors",
+      "quantization": null,
+      "role": "weights",
+      "size_bytes": 1138046120
+    },
+    {
+      "format": "safetensors",
+      "oid": "73bf5a6857a0132d391cebabe786944597bdab4a",
+      "path": "bf16/model-00007-of-00007.safetensors",
+      "quantization": null,
+      "role": "weights",
+      "size_bytes": 1111900896
+    }
+  ],
+  "capabilities": {
+    "classification": {
+      "status": "unknown"
+    },
+    "embeddings": {
+      "status": "unknown"
+    },
+    "reasoning": {
+      "status": "unknown"
+    },
+    "reranking": {
+      "status": "unknown"
+    },
+    "structured_output": {
+      "status": "unknown"
+    },
+    "text_generation": {
+      "evidence": "HF pipeline_tag",
+      "status": "declared"
+    },
+    "tool_calling": {
+      "status": "unknown"
+    },
+    "vision": {
+      "status": "unknown"
+    }
+  },
+  "constraints": {
+    "languages": [
+      "en",
+      "pt"
+    ],
+    "max_context_tokens": null,
+    "max_output_tokens": null
+  },
+  "extensions": {
+    "artifact_roles_basis": "filename heuristic; inspect artifacts before loading",
+    "base_models": [
+      "nvidia/NVIDIA-Nemotron-Labs-Dory1.0-4B-BF16"
+    ],
+    "decision_model_tag": false
+  },
+  "model_kind": "chat",
+  "model_version": "3.5",
+  "provenance": {
+    "evidence": [
+      "Hugging Face repository metadata and complete file tree at source revision; inference not tested"
+    ],
+    "generator": "kairos-adapter-pack/0.1.0",
+    "pipeline_tag": "text-generation",
+    "source_revision": "50e42897a66df54c397ac5fbbb97d6a7df6abaa8"
+  },
+  "repo_id": "Walkowicz/kairos-sophron-3.5-4b-mlx",
+  "schema_version": "1.0.0"
+}

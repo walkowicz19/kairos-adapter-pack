@@ -1,0 +1,109 @@
+{
+  "architecture": null,
+  "artifacts": [
+    {
+      "format": "gguf",
+      "oid": "ff2de83b1a540d15f34e7e4d349df74d44f1c2e7",
+      "path": "Kairos-Sophia-3.0-MoE-26B.BF16.gguf",
+      "quantization": "BF16",
+      "role": "weights",
+      "size_bytes": 52226509408
+    },
+    {
+      "format": "gguf",
+      "oid": "31dfbcda68ce8b7da2105b16884090d417646351",
+      "path": "Kairos-Sophia-3.0-MoE-26B.Q5_K_M.gguf",
+      "quantization": "Q5_K_M",
+      "role": "weights",
+      "size_bytes": 19906436544
+    },
+    {
+      "format": "gguf",
+      "oid": "040482cb1f811c9125fc71b769a3ac1bcfb0810c",
+      "path": "Kairos-Sophia-3.0-MoE-26B.UD-IQ1_M.gguf",
+      "quantization": "UD-IQ1_M",
+      "role": "weights",
+      "size_bytes": 9313449792
+    },
+    {
+      "format": "gguf",
+      "oid": "14241b92f9d43bdffa2d37c67a298532b936a7ca",
+      "path": "Kairos-Sophia-3.0-MoE-26B.UD-Q3_K_XL.gguf",
+      "quantization": "UD-Q3_K_XL",
+      "role": "weights",
+      "size_bytes": 14377825344
+    },
+    {
+      "format": "gguf",
+      "oid": "f44111f9efcd9e517babe5296a4a89fa99b53982",
+      "path": "mmproj-Kairos-Sophia-3.0-MoE-26B-BF16.gguf",
+      "quantization": "BF16",
+      "role": "projector",
+      "size_bytes": 641805824
+    },
+    {
+      "format": "gguf",
+      "oid": "68f6d97d2a10412e6bf949d6e3c89d8bdb41ea33",
+      "path": "mmproj-Kairos-Sophia-3.0-MoE-26B-Q8_0.gguf",
+      "quantization": "Q8_0",
+      "role": "projector",
+      "size_bytes": 345910784
+    }
+  ],
+  "capabilities": {
+    "classification": {
+      "status": "unknown"
+    },
+    "embeddings": {
+      "status": "unknown"
+    },
+    "reasoning": {
+      "status": "unknown"
+    },
+    "reranking": {
+      "status": "unknown"
+    },
+    "structured_output": {
+      "status": "unknown"
+    },
+    "text_generation": {
+      "evidence": "HF pipeline_tag",
+      "status": "declared"
+    },
+    "tool_calling": {
+      "evidence": "HF model tag; untested",
+      "status": "declared"
+    },
+    "vision": {
+      "evidence": "HF pipeline_tag",
+      "status": "declared"
+    }
+  },
+  "constraints": {
+    "languages": [
+      "en",
+      "pt"
+    ],
+    "max_context_tokens": null,
+    "max_output_tokens": null
+  },
+  "extensions": {
+    "artifact_roles_basis": "filename heuristic; inspect artifacts before loading",
+    "base_models": [
+      "thinkingmachines/Inkling-2-Mini"
+    ],
+    "decision_model_tag": false
+  },
+  "model_kind": "multimodal",
+  "model_version": "3.0",
+  "provenance": {
+    "evidence": [
+      "Hugging Face repository metadata and complete file tree at source revision; inference not tested"
+    ],
+    "generator": "kairos-adapter-pack/0.1.0",
+    "pipeline_tag": "image-text-to-text",
+    "source_revision": "b32d4d27c4c19f71577501717f0a576c7ec9789c"
+  },
+  "repo_id": "Walkowicz/kairos-sophia-3.0-moe-26b",
+  "schema_version": "1.0.0"
+}

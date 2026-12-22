@@ -1,0 +1,19 @@
+{
+ "$schema":"https://json-schema.org/draft/2020-12/schema",
+ "title":"Kairos Model Manifest v1",
+ "type":"object",
+ "required":["schema_version","repo_id","model_version","model_kind","artifacts","capabilities","constraints","provenance"],
+ "additionalProperties":false,
+ "properties":{
+  "schema_version":{"const":"1.0.0"},
+  "repo_id":{"type":"string","pattern":"^Walkowicz/kairos-[A-Za-z0-9_.-]+$"},
+  "model_version":{"type":["string","null"]},
+  "model_kind":{"enum":["chat","multimodal","classifier","feature-extraction","embedding","reranker","auxiliary","unknown"]},
+  "architecture":{"type":["string","null"]},
+  "artifacts":{"type":"array","minItems":1,"items":{"type":"object","required":["path","format","role","size_bytes","oid"],"additionalProperties":false,"properties":{"path":{"type":"string","minLength":1},"format":{"enum":["gguf","safetensors","onnx","bin","pt","other"]},"role":{"enum":["weights","adapter","projector","auxiliary","unknown"]},"size_bytes":{"type":["integer","null"],"minimum":0},"oid":{"type":["string","null"]},"quantization":{"type":["string","null"]}}}},
+  "capabilities":{"type":"object","required":["text_generation","tool_calling","structured_output","reasoning","vision","embeddings","reranking","classification"],"additionalProperties":{"type":"object","required":["status"],"additionalProperties":false,"properties":{"status":{"enum":["unknown","declared","unsupported","experimental"]},"evidence":{"type":"string"}}}},
+  "constraints":{"type":"object","required":["max_context_tokens","max_output_tokens","languages"],"additionalProperties":false,"properties":{"max_context_tokens":{"type":["integer","null"],"minimum":1},"max_output_tokens":{"type":["integer","null"],"minimum":1},"languages":{"type":"array","items":{"type":"string"},"uniqueItems":true}}},
+  "provenance":{"type":"object","required":["source_revision","generator","pipeline_tag","evidence"],"additionalProperties":false,"properties":{"source_revision":{"type":"string","pattern":"^[0-9a-f]{40,64}$"},"generator":{"const":"kairos-adapter-pack/0.1.0"},"pipeline_tag":{"type":["string","null"]},"evidence":{"type":"array","items":{"type":"string"}}}},
+  "extensions":{"type":"object"}
+ }
+}

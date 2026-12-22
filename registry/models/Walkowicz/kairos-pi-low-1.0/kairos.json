@@ -1,0 +1,65 @@
+{
+  "architecture": "kairos_pi_low",
+  "artifacts": [
+    {
+      "format": "safetensors",
+      "oid": "2c1db2b777b69efed61b2066d022afda35ced537",
+      "path": "model.safetensors",
+      "quantization": null,
+      "role": "weights",
+      "size_bytes": 598441240
+    }
+  ],
+  "capabilities": {
+    "classification": {
+      "status": "unknown"
+    },
+    "embeddings": {
+      "status": "unknown"
+    },
+    "reasoning": {
+      "status": "unknown"
+    },
+    "reranking": {
+      "status": "unknown"
+    },
+    "structured_output": {
+      "status": "unknown"
+    },
+    "text_generation": {
+      "status": "unknown"
+    },
+    "tool_calling": {
+      "status": "unknown"
+    },
+    "vision": {
+      "status": "unknown"
+    }
+  },
+  "constraints": {
+    "languages": [
+      "en"
+    ],
+    "max_context_tokens": null,
+    "max_output_tokens": null
+  },
+  "extensions": {
+    "artifact_roles_basis": "filename heuristic; inspect artifacts before loading",
+    "base_models": [
+      "answerdotai/ModernBERT-base"
+    ],
+    "decision_model_tag": true
+  },
+  "model_kind": "auxiliary",
+  "model_version": "1.0",
+  "provenance": {
+    "evidence": [
+      "Hugging Face repository metadata and complete file tree at source revision; inference not tested"
+    ],
+    "generator": "kairos-adapter-pack/0.1.0",
+    "pipeline_tag": "feature-extraction",
+    "source_revision": "5358bad0c9a8e336d29e859b00b31f694c055fc0"
+  },
+  "repo_id": "Walkowicz/kairos-pi-low-1.0",
+  "schema_version": "1.0.0"
+}

@@ -1,0 +1,75 @@
+{
+  "architecture": null,
+  "artifacts": [
+    {
+      "format": "gguf",
+      "oid": "0eb32c3e388a7bec9d8e56030f9726c56594913c",
+      "path": "kairos-sotos-3.0-1.7B.BF16.gguf",
+      "quantization": "BF16",
+      "role": "weights",
+      "size_bytes": 3466625664
+    },
+    {
+      "format": "gguf",
+      "oid": "2394565489111061e65197e216c8948a8f68c9c9",
+      "path": "kairos-sotos-3.0-1.7B.Q5_K_M.gguf",
+      "quantization": "Q5_K_M",
+      "role": "weights",
+      "size_bytes": 1258662528
+    }
+  ],
+  "capabilities": {
+    "classification": {
+      "status": "unknown"
+    },
+    "embeddings": {
+      "status": "unknown"
+    },
+    "reasoning": {
+      "status": "unknown"
+    },
+    "reranking": {
+      "status": "unknown"
+    },
+    "structured_output": {
+      "status": "unknown"
+    },
+    "text_generation": {
+      "evidence": "HF pipeline_tag",
+      "status": "declared"
+    },
+    "tool_calling": {
+      "status": "unknown"
+    },
+    "vision": {
+      "status": "unknown"
+    }
+  },
+  "constraints": {
+    "languages": [
+      "en",
+      "pt"
+    ],
+    "max_context_tokens": null,
+    "max_output_tokens": null
+  },
+  "extensions": {
+    "artifact_roles_basis": "filename heuristic; inspect artifacts before loading",
+    "base_models": [
+      "LiquidAI/LFM3-1.7B"
+    ],
+    "decision_model_tag": false
+  },
+  "model_kind": "chat",
+  "model_version": "3.0",
+  "provenance": {
+    "evidence": [
+      "Hugging Face repository metadata and complete file tree at source revision; inference not tested"
+    ],
+    "generator": "kairos-adapter-pack/0.1.0",
+    "pipeline_tag": "text-generation",
+    "source_revision": "783b3b0cc1df7bc3e2c88a3ce1ca2d4c829a77e9"
+  },
+  "repo_id": "Walkowicz/kairos-sotos-3.0-1.7b",
+  "schema_version": "1.0.0"
+}

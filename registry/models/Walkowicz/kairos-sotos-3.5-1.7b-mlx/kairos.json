@@ -1,0 +1,83 @@
+{
+  "architecture": null,
+  "artifacts": [
+    {
+      "format": "safetensors",
+      "oid": "31ef3baf22934dfc12eb55a0b152946003cf02e3",
+      "path": "5bit/model.safetensors",
+      "quantization": null,
+      "role": "weights",
+      "size_bytes": 1189135469
+    },
+    {
+      "format": "safetensors",
+      "oid": "3af4f86e25b50cb016b3a3a20522253972000b8a",
+      "path": "8bit/model.safetensors",
+      "quantization": null,
+      "role": "weights",
+      "size_bytes": 1837291009
+    },
+    {
+      "format": "safetensors",
+      "oid": "91c0ed91bd11306b86eb2b4834be51cf7ac31c99",
+      "path": "bf16/model.safetensors",
+      "quantization": null,
+      "role": "weights",
+      "size_bytes": 3457639713
+    }
+  ],
+  "capabilities": {
+    "classification": {
+      "status": "unknown"
+    },
+    "embeddings": {
+      "status": "unknown"
+    },
+    "reasoning": {
+      "status": "unknown"
+    },
+    "reranking": {
+      "status": "unknown"
+    },
+    "structured_output": {
+      "status": "unknown"
+    },
+    "text_generation": {
+      "evidence": "HF pipeline_tag",
+      "status": "declared"
+    },
+    "tool_calling": {
+      "status": "unknown"
+    },
+    "vision": {
+      "status": "unknown"
+    }
+  },
+  "constraints": {
+    "languages": [
+      "en",
+      "pt"
+    ],
+    "max_context_tokens": null,
+    "max_output_tokens": null
+  },
+  "extensions": {
+    "artifact_roles_basis": "filename heuristic; inspect artifacts before loading",
+    "base_models": [
+      "LiquidAI/LFM3-1.7B"
+    ],
+    "decision_model_tag": false
+  },
+  "model_kind": "chat",
+  "model_version": "3.5",
+  "provenance": {
+    "evidence": [
+      "Hugging Face repository metadata and complete file tree at source revision; inference not tested"
+    ],
+    "generator": "kairos-adapter-pack/0.1.0",
+    "pipeline_tag": "text-generation",
+    "source_revision": "7a99b0b574c09a3a41843af0d53c9d7bfb97b175"
+  },
+  "repo_id": "Walkowicz/kairos-sotos-3.5-1.7b-mlx",
+  "schema_version": "1.0.0"
+}

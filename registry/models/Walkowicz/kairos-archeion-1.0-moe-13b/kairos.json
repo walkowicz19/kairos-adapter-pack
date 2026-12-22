@@ -1,0 +1,91 @@
+{
+  "architecture": null,
+  "artifacts": [
+    {
+      "format": "gguf",
+      "oid": "49b34b2651264cb95e02d3a8e2dfd4bfb164508e",
+      "path": "kairos-archeion-1.0-moe-13b.BF16.gguf",
+      "quantization": "BF16",
+      "role": "weights",
+      "size_bytes": 26165336736
+    },
+    {
+      "format": "gguf",
+      "oid": "378835f9161c5f86bc3804df6268d04764739aaa",
+      "path": "kairos-archeion-1.0-moe-13b.IQ4_XS.gguf",
+      "quantization": "IQ4_XS",
+      "role": "weights",
+      "size_bytes": 8049769376
+    },
+    {
+      "format": "gguf",
+      "oid": "201cb6e6f118a7d50c06e35bf2068aa1244fa644",
+      "path": "kairos-archeion-1.0-moe-13b.Q5_K_M.gguf",
+      "quantization": "Q5_K_M",
+      "role": "weights",
+      "size_bytes": 9370385312
+    },
+    {
+      "format": "gguf",
+      "oid": "f66c62c76a2e1e548f0a37a067bf9e8fab99327b",
+      "path": "kairos-archeion-1.0-moe-13b.UD-Q3_K_XL.gguf",
+      "quantization": "UD-Q3_K_XL",
+      "role": "weights",
+      "size_bytes": 7556283296
+    }
+  ],
+  "capabilities": {
+    "classification": {
+      "status": "unknown"
+    },
+    "embeddings": {
+      "status": "unknown"
+    },
+    "reasoning": {
+      "status": "unknown"
+    },
+    "reranking": {
+      "status": "unknown"
+    },
+    "structured_output": {
+      "status": "unknown"
+    },
+    "text_generation": {
+      "evidence": "HF pipeline_tag",
+      "status": "declared"
+    },
+    "tool_calling": {
+      "status": "unknown"
+    },
+    "vision": {
+      "status": "unknown"
+    }
+  },
+  "constraints": {
+    "languages": [
+      "en",
+      "pt"
+    ],
+    "max_context_tokens": null,
+    "max_output_tokens": null
+  },
+  "extensions": {
+    "artifact_roles_basis": "filename heuristic; inspect artifacts before loading",
+    "base_models": [
+      "IFM/K2-Horizon-7B"
+    ],
+    "decision_model_tag": false
+  },
+  "model_kind": "chat",
+  "model_version": "1.0",
+  "provenance": {
+    "evidence": [
+      "Hugging Face repository metadata and complete file tree at source revision; inference not tested"
+    ],
+    "generator": "kairos-adapter-pack/0.1.0",
+    "pipeline_tag": "text-generation",
+    "source_revision": "aad3f7bc83fa403791382afb2c7f24bdd08101f8"
+  },
+  "repo_id": "Walkowicz/kairos-archeion-1.0-moe-13b",
+  "schema_version": "1.0.0"
+}

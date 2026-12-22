@@ -1,0 +1,75 @@
+{
+  "architecture": null,
+  "artifacts": [
+    {
+      "format": "gguf",
+      "oid": "23c61f8410cecff319316f7d3d7431badc67ff79",
+      "path": "kairos-sotos-2.0-4B-BF16.gguf",
+      "quantization": "BF16",
+      "role": "weights",
+      "size_bytes": 8424385888
+    },
+    {
+      "format": "gguf",
+      "oid": "3b5d51c489e3bb48aa8a6cd052edc52fbea74c86",
+      "path": "kairos-sotos-2.0-4B.Q5_K_M.gguf",
+      "quantization": "Q5_K_M",
+      "role": "weights",
+      "size_bytes": 3074979168
+    }
+  ],
+  "capabilities": {
+    "classification": {
+      "status": "unknown"
+    },
+    "embeddings": {
+      "status": "unknown"
+    },
+    "reasoning": {
+      "status": "unknown"
+    },
+    "reranking": {
+      "status": "unknown"
+    },
+    "structured_output": {
+      "status": "unknown"
+    },
+    "text_generation": {
+      "evidence": "HF pipeline_tag",
+      "status": "declared"
+    },
+    "tool_calling": {
+      "status": "unknown"
+    },
+    "vision": {
+      "status": "unknown"
+    }
+  },
+  "constraints": {
+    "languages": [
+      "en",
+      "pt"
+    ],
+    "max_context_tokens": null,
+    "max_output_tokens": null
+  },
+  "extensions": {
+    "artifact_roles_basis": "filename heuristic; inspect artifacts before loading",
+    "base_models": [
+      "Qwen/Qwen3.5-4B"
+    ],
+    "decision_model_tag": false
+  },
+  "model_kind": "chat",
+  "model_version": "2.0",
+  "provenance": {
+    "evidence": [
+      "Hugging Face repository metadata and complete file tree at source revision; inference not tested"
+    ],
+    "generator": "kairos-adapter-pack/0.1.0",
+    "pipeline_tag": "text-generation",
+    "source_revision": "03b392bc53ca87ee47d5a2349a5dc3b62d5f3742"
+  },
+  "repo_id": "Walkowicz/kairos-sotos-2.0-4B",
+  "schema_version": "1.0.0"
+}

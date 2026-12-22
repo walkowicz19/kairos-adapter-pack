@@ -1,0 +1,92 @@
+{
+  "architecture": null,
+  "artifacts": [
+    {
+      "format": "safetensors",
+      "oid": "632f0cffbbee6345e760820ceee3cd0e8e9857f3",
+      "path": "kairos-phronesis-2.0-maxi-mm_projectors.safetensors",
+      "quantization": null,
+      "role": "weights",
+      "size_bytes": 150033948
+    },
+    {
+      "format": "gguf",
+      "oid": "e3596f9a29ecdfa13c5b0e1bdec05269853e70c0",
+      "path": "kairos-phronesis-2.0-maxi.BF16.gguf",
+      "quantization": "BF16",
+      "role": "weights",
+      "size_bytes": 18010422720
+    },
+    {
+      "format": "gguf",
+      "oid": "0eb2527bec5bfb629ac0e73162db1530c18e8053",
+      "path": "kairos-phronesis-2.0-maxi.Q5_K_M.gguf",
+      "quantization": "Q5_K_M",
+      "role": "weights",
+      "size_bytes": 6466084544
+    },
+    {
+      "format": "gguf",
+      "oid": "8da17cbe06adfd90858020b24b7d0ba921407c58",
+      "path": "kairos-phronesis-2.0-maxi.UD-Q3_K_XL.gguf",
+      "quantization": "UD-Q3_K_XL",
+      "role": "weights",
+      "size_bytes": 4991295168
+    }
+  ],
+  "capabilities": {
+    "classification": {
+      "status": "unknown"
+    },
+    "embeddings": {
+      "status": "unknown"
+    },
+    "reasoning": {
+      "status": "unknown"
+    },
+    "reranking": {
+      "status": "unknown"
+    },
+    "structured_output": {
+      "status": "unknown"
+    },
+    "text_generation": {
+      "evidence": "HF pipeline_tag",
+      "status": "declared"
+    },
+    "tool_calling": {
+      "status": "unknown"
+    },
+    "vision": {
+      "status": "unknown"
+    }
+  },
+  "constraints": {
+    "languages": [
+      "en",
+      "pt",
+      "pt-br"
+    ],
+    "max_context_tokens": null,
+    "max_output_tokens": null
+  },
+  "extensions": {
+    "artifact_roles_basis": "filename heuristic; inspect artifacts before loading",
+    "base_models": [
+      "IFM/K2-Horizon-7B"
+    ],
+    "decision_model_tag": true
+  },
+  "model_kind": "chat",
+  "model_version": "2.0",
+  "provenance": {
+    "evidence": [
+      "Hugging Face repository metadata and complete file tree at source revision; inference not tested"
+    ],
+    "generator": "kairos-adapter-pack/0.1.0",
+    "pipeline_tag": "text-generation",
+    "source_revision": "f3455538ccb55525d742a82d50530750677f33d8"
+  },
+  "repo_id": "Walkowicz/kairos-phronesis-2.0-maxi",
+  "schema_version": "1.0.0"
+}

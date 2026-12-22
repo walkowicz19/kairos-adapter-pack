@@ -1,0 +1,76 @@
+{
+  "architecture": null,
+  "artifacts": [
+    {
+      "format": "gguf",
+      "oid": "e0d485e8d093ece4d9058a19167cbfa5b2d1ea1e",
+      "path": "kairos-sotos-3.5-moe-26b.UD-Q3_K_XL.lora.gguf",
+      "quantization": "UD-Q3_K_XL",
+      "role": "adapter",
+      "size_bytes": 405135968
+    },
+    {
+      "format": "gguf",
+      "oid": "336f756c5b70ab4970e683baec7f9e94f4d82157",
+      "path": "mmproj-BF16.gguf",
+      "quantization": "BF16",
+      "role": "projector",
+      "size_bytes": 641805760
+    }
+  ],
+  "capabilities": {
+    "classification": {
+      "status": "unknown"
+    },
+    "embeddings": {
+      "status": "unknown"
+    },
+    "reasoning": {
+      "status": "unknown"
+    },
+    "reranking": {
+      "status": "unknown"
+    },
+    "structured_output": {
+      "status": "unknown"
+    },
+    "text_generation": {
+      "evidence": "HF pipeline_tag",
+      "status": "declared"
+    },
+    "tool_calling": {
+      "status": "unknown"
+    },
+    "vision": {
+      "evidence": "HF pipeline_tag",
+      "status": "declared"
+    }
+  },
+  "constraints": {
+    "languages": [
+      "en",
+      "pt"
+    ],
+    "max_context_tokens": null,
+    "max_output_tokens": null
+  },
+  "extensions": {
+    "artifact_roles_basis": "filename heuristic; inspect artifacts before loading",
+    "base_models": [
+      "thinkingmachines/Inkling-2-Mini"
+    ],
+    "decision_model_tag": false
+  },
+  "model_kind": "multimodal",
+  "model_version": "3.5",
+  "provenance": {
+    "evidence": [
+      "Hugging Face repository metadata and complete file tree at source revision; inference not tested"
+    ],
+    "generator": "kairos-adapter-pack/0.1.0",
+    "pipeline_tag": "image-text-to-text",
+    "source_revision": "624f088bcad50dd2bc848e7e79c303e7a48b6370"
+  },
+  "repo_id": "Walkowicz/kairos-sotos-3.5-moe-26b",
+  "schema_version": "1.0.0"
+}

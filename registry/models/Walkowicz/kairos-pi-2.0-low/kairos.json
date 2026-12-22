@@ -1,0 +1,84 @@
+{
+  "architecture": null,
+  "artifacts": [
+    {
+      "format": "safetensors",
+      "oid": "8348a4f422416a6852d8e9279b9e923ba7a58b58",
+      "path": "model.safetensors",
+      "quantization": null,
+      "role": "weights",
+      "size_bytes": 612470532
+    },
+    {
+      "format": "onnx",
+      "oid": "5b6a202b6941aec0a130b58515d557357e329cbb",
+      "path": "onnx/kairos_pi2_low.onnx",
+      "quantization": null,
+      "role": "weights",
+      "size_bytes": 608282747
+    },
+    {
+      "format": "onnx",
+      "oid": "87f8f84a91856d802879da18371c60bf87899378",
+      "path": "onnx/kairos_pi2_low_int8.onnx",
+      "quantization": null,
+      "role": "weights",
+      "size_bytes": 233836733
+    }
+  ],
+  "capabilities": {
+    "classification": {
+      "evidence": "HF pipeline_tag",
+      "status": "declared"
+    },
+    "embeddings": {
+      "status": "unknown"
+    },
+    "reasoning": {
+      "status": "unknown"
+    },
+    "reranking": {
+      "status": "unknown"
+    },
+    "structured_output": {
+      "status": "unknown"
+    },
+    "text_generation": {
+      "status": "unknown"
+    },
+    "tool_calling": {
+      "status": "unknown"
+    },
+    "vision": {
+      "status": "unknown"
+    }
+  },
+  "constraints": {
+    "languages": [
+      "en",
+      "pt",
+      "pt-br"
+    ],
+    "max_context_tokens": null,
+    "max_output_tokens": null
+  },
+  "extensions": {
+    "artifact_roles_basis": "filename heuristic; inspect artifacts before loading",
+    "base_models": [
+      "dmis-lab/UltraBERT-150M"
+    ],
+    "decision_model_tag": true
+  },
+  "model_kind": "classifier",
+  "model_version": "2.0",
+  "provenance": {
+    "evidence": [
+      "Hugging Face repository metadata and complete file tree at source revision; inference not tested"
+    ],
+    "generator": "kairos-adapter-pack/0.1.0",
+    "pipeline_tag": "text-classification",
+    "source_revision": "6813427a3c249e8a8f94c4c9c26c5a9b2c40690d"
+  },
+  "repo_id": "Walkowicz/kairos-pi-2.0-low",
+  "schema_version": "1.0.0"
+}
